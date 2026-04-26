@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <title>Portfólio - Eventos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="decoracao">
+  <span>🎈</span>
+  <span>⭐</span>
+  <span>🎉</span>
+  <span>🎪</span>
+  <span>🎈</span>
+  <span>🎈</span>
+  <span>⭐</span>
+  <span>🎉</span>
+  <span>🎪</span>
+  <span>🎈</span>
+</div>
+<header>
+  <h1>🎪 Criança Feliz</h1>
+  <p>Brinquedos Infláveis • Eventos • Diversão</p>
+</header>
+
+<section class="hero">
+  <h2>Transformamos seu evento em diversão!</h2>
+</section>
+
+
+<section class="galeria">
+  <h2>📸 Nossos Serviços</h2>
+  <p class="descricao-servicos">
+  Oferecemos brinquedos infláveis de alta qualidade para festas e eventos, 
+  garantindo diversão, segurança e momentos inesquecíveis para crianças e toda a família. 
+  Trabalhamos com escorregadores, cama elástica e diversas atrações para tornar seu evento único!
+</p>
+
+  <!-- FOTO -->
+  <img src="assets/foto1.jpeg" alt="Brinquedo 1">
+  <img src="assets/foto2.jpeg" alt="Brinquedo 2">
+  <img src="assets/foto3.jpeg" alt="Brinquedo 3">
+  <img src="assets/foto4.jpeg" alt="Brinquedo 4">
+  <img src="assets/foto6.jpg" alt="Brinquedo 6">
+
+</section>
+
+<section class="video">
+  <h2>🎥 Vídeo do Evento</h2>
+  <p class="link-video">
+  ▶ Assista ao vídeo completo:
+  <a href="assets/video1.mp4" target="_blank">
+    Clique aqui
+  </a>
+</p>
+  <video controls>
+    <source src="assets/video1.mp4" type="video/mp4">
+  </video>
+</section>
+
+<section class="documentos">
+  <h2>📄 Documentos</h2>
+
+  <div class="docs-grid">
+    <div class="doc-card">
+      <img src="assets/doc1.jpeg" alt="Credencial" class="doc-thumb">
+      <a href="assets/doc1.jpeg" target="_blank">Abrir Credencial</a>
+    </div>
+
+    <div class="doc-card">
+      <img src="assets/doc2.jpg" alt="Certificado Militar" class="doc-thumb">
+      <a href="assets/doc2.jpg" target="_blank">Abrir Certificado Militar</a>
+    </div>
+
+    <div class="doc-card">
+      <img src="assets/doc3.jpg" alt="Inscrição Evento" class="doc-thumb">
+      <a href="assets/doc3.jpg" target="_blank">Abrir Inscrição Evento</a>
+    </div>
+  </div>
+</section>
+
+<section class="contato">
+  <h2>📞 Entre em Contato</h2>
+
+  <!-- BOTÕES -->
+  <div class="contato-box">
+    <a href="https://wa.me/5595984106253" target="_blank" class="btn-whats">
+      💬 Falar no WhatsApp
+    </a>
+
+    <a href="https://www.instagram.com/andersonpereira808/" target="_blank" class="btn-insta">
+      📸 Seguir no Instagram
+    </a>
+
+  </div>
+
+  <!-- INFORMAÇÕES ABAIXO -->
+  <div class="info-contato">
+    <p><i class="fa-solid fa-phone"></i> (95) 98410-6253</p>
+
+<p><i class="fa-brands fa-instagram"></i> @andersonpereira808</p>
+
+<p><i class="fa-solid fa-envelope"></i> Andersonpereiraopx@gmail.com</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>🎪 Criança Feliz Eventos</p>
+  <p>© 2026 - Todos os direitos reservados</p>
+</footer>
+
+<script>
+  const elementos = document.querySelectorAll("section");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("mostrar");
+      }
+    });
+  });
+
+  elementos.forEach((el) => {
+    el.classList.add("esconder");
+    observer.observe(el);
+  });
+</script>
+
+<div class="baloes">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+</body>
+</html>
